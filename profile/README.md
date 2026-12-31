@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./image/club.png" width="240" alt="CQUPT ACM">
+
 # Better CQUPT ACM
 
 **让重邮 ACM 变得更好。**
